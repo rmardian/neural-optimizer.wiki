@@ -4,8 +4,8 @@ Neural Optimizer is a Web-UI automated machine learning (Auto-ML) platform, spec
 # Folder Structure
 
 * **root** - The root directory of the repository contains executable files for Neural Optimizer. _app.py_ is for running the tool at a remote server (e.g. EC2 instance on AWS)., while _app_local.py_ is for executing at the local server. _config.py_ contains some important configs, such as default neural network parameters, default hyperparameter space, domain name, default root path, etc. Neural Optimizer can also be run in parallel with DAFD. In this case, please make sure to change CONFIG['domain'] to appropriate localhost and port.
-* **app\_mod_dafd** - The app folder contains most important files. _mod_dafd_ contains all the files for DAFD. Further information about DAFD can be found at https://github.com/CIDARLAB/DAFD.
-* **app\_mod_NN** - This folder in the core modules for Neural Optimizer. It contains _views.py_, which is a collection of routers for all available task within the tool; _controller.py_, which is a collection of algorithm and control flow for automated machine learning pipeline, and _model.py_ which specifies functions to build neural network architecture and custom evaluation metrics.
-* **app\resources\_inputs** - This folder stores all the data inputs, example datasets, and .h5 and json files for the best weight and architecture of the trained models.
-* **app\_static** - This folder contains all css, javascripts, and images for UI decoration. 
-* **app\_templates** - This folder contains all HTML forms. 
+* **app\mod_dafd** - The app folder contains most important files. _mod_dafd_ contains all the files for DAFD. Further information about DAFD can be found at https://github.com/CIDARLAB/DAFD.
+* **app\mod_NN** - This folder in the core modules for Neural Optimizer. It contains _views.py_, which is a collection of routers for all available task within the tool; _controller.py_, which is a collection of algorithm and control flow for automated machine learning pipeline, and _model.py_ which specifies functions to build neural network architecture and custom evaluation metrics.
+* **app\resources\inputs** - This folder stores all the data inputs, example datasets, and .h5 and json files for the best weight and architecture of the trained models.
+* **app\static** - This folder contains all css, javascripts, and images for UI decoration. 
+* **app\templates** - This folder contains all HTML forms. 
